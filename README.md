@@ -1,57 +1,58 @@
 <div align="center">
 
-<picture>
-  <source media="(max-width: 620px)" srcset="assets/king-already-ascii-mobile.svg">
-  <img src="assets/king-already-ascii-dark.svg" alt="King Already, full-stack developer, illustrated as an animated ASCII KA terminal" width="100%">
-</picture>
+<a href="https://kalready20.github.io/Kalready20/">
+  <picture>
+    <source media="(max-width: 620px)" srcset="assets/king-already-3d-ascii-mobile.gif">
+    <img src="assets/king-already-3d-ascii.gif" alt="King Already — 3D spinning ASCII KA monogram and holographic terminal" width="100%">
+  </picture>
+</a>
 
-# King Already
+<br>
 
-**Full-Stack Developer** · Software Architecture · UI Engineering
-
-*Building reliable systems and exceptional digital experiences.*
-
-[**Explore my GitHub →**](https://github.com/Kalready20)
+[![Interactive 3D ASCII Terminal](https://img.shields.io/badge/✦_Launch_Interactive_3D_ASCII_Terminal-080e1a?style=for-the-badge&logoColor=76f5ce&color=13303d)](https://kalready20.github.io/Kalready20/)
+[![Featured Case Study](https://img.shields.io/badge/Featured_Work-Naads_Brushes_Case_Study-702c4c?style=for-the-badge)](https://github.com/Kalready20/naads-brushes-showcase)
 
 </div>
 
 ---
 
+### Featured Shipped Work
+
+<div align="center">
+  <a href="https://github.com/Kalready20/naads-brushes-showcase">
+    <img src="assets/naads-hero-showcase.png" alt="Naads Brushes — Custom Rose Glass booking platform showcase" width="100%">
+  </a>
+</div>
+
+**[Naads Brushes Studio Platform →](https://github.com/Kalready20/naads-brushes-showcase)** · **[Live Site (`naadsbrushes.com`) ↗](https://naadsbrushes.com)**
+
+- **100 / 100 / 100 / 100** Google PageSpeed Insights (Desktop & Mobile) and **3 / 3** Agentic Browsing with zero red warnings
+- **Full-Stack Architecture:** Custom Rose Glass vanilla frontend, Python 3.12 (FastAPI), PostgreSQL 16 capacity & deposit ledgers, Cloudflare Tunnel zero-open-port edge, Azure Container Apps, Entra MFA owner workspace, Resend transactional email workflows, and a Three.js 3D system explorer
+- *Source code maintained privately under **K. A. Computer Solutions (`@solvgrid-lab`)**.*
+
+---
+
 ### About Me
 
-I'm King Already, a software developer focused on building robust full-stack applications, scalable backend systems, and thoughtfully designed digital experiences.
+I'm **King Already**, a full-stack engineer and system architect building resilient web applications, clean relational backends, and tactile user interfaces.
 
-My work spans frontend engineering, API development, relational databases, software architecture, automated testing, cloud deployment, and security-conscious development.
-
-I believe great software requires more than functional code. It demands clear architecture, reliable systems, intuitive interfaces, and attention to the details that make products exceptional.
-
-**What drives my work:** Engineering quality, purposeful design, continuous improvement, and building software that solves meaningful problems.
+I care about systems that hold up under real-world constraints — fast on mobile networks, straightforward for business owners, predictable in cloud cost, and verified end-to-end before release.
 
 ### Engineering Focus
 
-- **Build:** Full-stack applications, backend services, and product experiences.
-- **Engineer:** API architecture, data models, workflows, automated testing, and verification.
-- **Refine:** Responsive interfaces, accessibility, meaningful motion, performance, and usability.
+- **Build:** Full-stack products from UI craft down to database integrity and automated workers.
+- **Architect:** Clear boundaries, C4 documentation, interactive 3D architecture maps, and strict secret isolation.
+- **Ship & Verify:** Automated security/regression suites, container scanning, edge caching, and measured Core Web Vitals.
 
 ### Technology Toolbox
 
-- **Languages:** `TypeScript` · `JavaScript` · `Python` · `SQL` · `HTML` · `CSS`
-- **Frontend:** `React` · `Next.js`
-- **Backend:** `Node.js` · `NestJS` · `REST APIs`
-- **Data:** `PostgreSQL` · `Prisma`
-- **Quality & Delivery:** `Git` · `GitHub Actions` · `Jest` · `Pytest`
-- **Cloud & Design:** `Azure` · `Figma` · `UI/UX` · `Motion`
-
-### How I Approach Software
-
-> Start with a clear architecture. Build with intent. Verify what matters. Make the experience feel effortless.
-
-I value readable systems, deliberate design decisions, security-conscious development, and practical testing. Good software should be understandable to the people building it and intuitive to the people using it.
+- **Languages:** `TypeScript` · `Python` · `JavaScript` · `SQL` · `HTML` · `CSS`
+- **Frontend:** `React` · `Next.js` · `Three.js` · `WebGL` · `Responsive UI & Motion`
+- **Backend & Data:** `FastAPI` · `Node.js` · `NestJS` · `PostgreSQL` · `Prisma` · `SQLite`
+- **Cloud & Delivery:** `Microsoft Azure` · `Cloudflare` · `Docker` · `GitHub Actions` · `Security Auditing`
 
 ---
 
 <div align="center">
-  <sub>Designed for clarity. Engineered with purpose.</sub>
-  <br>
-  <sub><a href="https://github.com/Kalready20">github.com/Kalready20</a></sub>
+  <sub>Designed for clarity. Engineered with purpose. · <a href="https://kalready20.github.io/Kalready20/">Open 3D ASCII Terminal</a> · <a href="https://github.com/Kalready20">github.com/Kalready20</a></sub>
 </div>
